@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -5,7 +6,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f4f6f0;
+    background: #faf6f0;
     color: #3e2c20;
 }
 
@@ -13,7 +14,8 @@ header {
     background: #3e2c20;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 18px;
+    letter-spacing: 1px;
 }
 
 h1 {
@@ -29,33 +31,59 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
+    margin: 0 15px;
     font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
 }
+
+nav a:hover {
+    background: #3e2c20;
+}
+
+
 
 main {
-    max-width: 800px;
-    margin: 20px auto;
+    max-width: 1000px;
+    margin: 30px auto;
     background: #fffdf9;
-    padding: 20px;
-    border-radius: 8px;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(62, 44, 32, 0.08);
 }
 
+
+/* TABEL DATA BARANG */
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 12px;
+    margin-top: 18px;
+    background: #fffdf9;
+    border-radius: 10px;
+    overflow: hidden;
 }
 
 th,
 td {
-    border: 1px solid #e2d6c5;
-    padding: 8px;
+    border-bottom: 1px solid #e2d6c5;
+    padding: 12px;
     text-align: left;
 }
 
 th {
-    background: #f3ece1;
+    background: #6f4e37;
+    color: white;
+    font-size: 14px;
+}
+
+td {
+    color: #3e2c20;
+    font-size: 14px;
+}
+
+tr:hover {
+    background: #faf6f0;
 }
 
 input,
@@ -71,17 +99,32 @@ button,
 .tombol {
     background: #6f4e37;
     color: white;
-    border: 0;
-    border-radius: 5px;
-    padding: 8px 14px;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 16px;
     cursor: pointer;
     text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover,
+.tombol:hover {
+    background: #3e2c20;
 }
 
 .hapus {
     background: #a83232;
+    border-radius: 7px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: bold;
 }
 
+.hapus:hover {
+    background: #7f1d1d;
+}
 .aksi form {
     display: inline;
 }
@@ -89,4 +132,53 @@ button,
 .pesan {
     color: #a83232;
     font-weight: bold;
+}
+
+
+/* DASHBOARD */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 20px 0 35px;
+}
+
+.kartu {
+    background: #fffdf9;
+    border: 1px solid #e2d6c5;
+    border-radius: 12px;
+    padding: 24px 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(62, 44, 32, 0.08);
+    transition: 0.3s;
+}
+
+.kartu:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(62, 44, 32, 0.15);
+}
+
+.kartu h3 {
+    color: #6f4e37;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.kartu p {
+    color: #3e2c20;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ikon {
+    font-size: 32px;
+    margin-bottom: 10px;
 }
