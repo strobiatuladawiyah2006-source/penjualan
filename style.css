@@ -1,15 +1,92 @@
-* { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fa; color: #1c2434; }
-header { background: #1e3a8a; color: white; text-align: center; padding: 10px; }
-h1 { font-size: 22px; }
-nav { background: #1d4ed8; text-align: center; padding: 10px; }
-nav a { color: white; text-decoration: none; margin: 0 12px; font-weight: bold; }
-main { max-width: 800px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; }
-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-th, td { border: 1px solid #ccd3e0; padding: 8px; text-align: left; }
-th { background: #e8edf8; }
-input, select { width: 100%; padding: 8px; margin: 4px 0 12px; }
-button, .tombol { background: #1d4ed8; color: white; border: 0; border-radius: 5px; padding: 8px 14px; cursor: pointer; text-decoration: none; }
-.hapus { background: #b91c1c; }
-.aksi form { display: inline; }
-.pesan { color: #b91c1c; font-weight: bold; }
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f0;
+    color: #3e2c20;
+}
+
+header {
+    background: #3e2c20;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+nav {
+    background: #6f4e37;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #fffdf9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    border: 1px solid #e2d6c5;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #f3ece1;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 4px 0 12px;
+    border: 1px solid #d6c5b2;
+    border-radius: 5px;
+}
+
+button,
+.tombol {
+    background: #6f4e37;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 8px 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hapus {
+    background: #a83232;
+}
+
+.aksi form {
+    display: inline;
+}
+
+.pesan {
+    color: #a83232;
+    font-weight: bold;
+}
