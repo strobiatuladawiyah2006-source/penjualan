@@ -53,3 +53,4 @@ include "header.php";
     <?php } ?>
 </table>
 <?php include "footer.php"; ?>
+<?php include "footer.php"; ?>

@@ -26,19 +26,22 @@ include "header.php";
 <h2>DASHBOARD</h2>
 <div class="dashboard">
     <div class="kartu">
+        <div class="ikon">📦</div>
         <h3>Total Barang</h3>
-        <p><?= $totalBarang ?></p>
     </div>
 
     <div class="kartu">
+        div class="ikon">📊</div>
         <h3>Total Stok</h3>
-        <p><?= $totalStok ?></p>
+        <p><?= $totalStok?></p>
     </div>
 
     <div class="kartu">
+        <div class="ikon">🏷️</div>
         <h3>Total Kategori</h3>
         <p><?= $totalKategori ?></p>
     </div>
+
 </div>
 
 <h2>Data Barang</h2>

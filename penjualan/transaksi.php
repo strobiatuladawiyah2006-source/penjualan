@@ -91,6 +91,7 @@ include "header.php";
 
 <h2>Riwayat Transaksi</h2>
 
+<div class="geser">
 <table>
     <tr>
         <th>No</th>
@@ -115,5 +116,6 @@ include "header.php";
         </tr>
     <?php } ?>
 </table>
+</div>
 
 <?php include "footer.php"; ?>

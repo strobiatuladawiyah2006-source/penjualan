@@ -9,6 +9,7 @@
 </head>
 
 <body>
+    <div class="aplikasi">
     <header>
         <h1>SISTEM INFORMASI PENJUALAN</h1>
     </header>
