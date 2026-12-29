@@ -410,4 +410,147 @@ button:hover,
         grid-template-columns: 1fr;
     }
 }
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
 
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid #e6dfd8;
+    border-radius: 10px;
+    padding: 16px;
+    background: #faf8f6;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.toolbar-left {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.search-input,
+.filter-select {
+    width: auto;
+    margin: 0;
+    padding: 9px 14px;
+    border: 1px solid #d7ccc8;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.search-input {
+    min-width: 220px;
+}
+
+.btn-add {
+    background: #8d6e63;
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.modern-table thead tr {
+    background: #5d4037;
+    color: #fff;
+}
+
+.modern-table th,
+.modern-table td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid #eee7e2;
+}
+
+.aksi-col {
+    white-space: nowrap;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.btn-ubah,
+.btn-hapus {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+}
+
+.btn-ubah {
+    background: #8d6e63;
+    margin-right: 4px;
+}
+
+.btn-hapus {
+    background: #c0564b;
+}
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-tersedia {
+    background: #e6f4ea;
+    color: #1e7e34;
+}
+
+.badge-menipis {
+    background: #fff3cd;
+    color: #b7791f;
+}
+
+.badge-habis {
+    background: #fdecea;
+    color: #c53030;
+}
+
+.alert-error {
+    background: #fdecea;
+    color: #c53030;
+    border: 1px solid #f5c2c0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
