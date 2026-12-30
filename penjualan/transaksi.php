@@ -62,29 +62,35 @@ include "header.php";
     <p><?= aman($pesan) ?></p>
 <?php } ?>
 
-<form method="post">
-    <label>Pelanggan</label>
-    <select name="id_pelanggan" required>
-        <option value="">-- Pilih Pelanggan --</option>
-        <?php while ($pel = mysqli_fetch_assoc($pelanggan)) { ?>
-            <option value="<?= (int) $pel['id_pelanggan'] ?>">
-                <?= aman($pel['nama_pelanggan']) ?>
-            </option>
-        <?php } ?>
-    </select>
+<form method="post" class="form-transaksi">
+    <div>
+        <label>Pelanggan</label>
+        <select name="id_pelanggan" required>
+            <option value="">-- Pilih Pelanggan --</option>
+            <?php while ($pel = mysqli_fetch_assoc($pelanggan)) { ?>
+                <option value="<?= (int) $pel['id_pelanggan'] ?>">
+                    <?= aman($pel['nama_pelanggan']) ?>
+                </option>
+            <?php } ?>
+        </select>
+    </div>
 
-    <label>Produk</label>
-    <select name="id_produk" required>
-        <option value="">-- Pilih Produk --</option>
-        <?php while ($brg = mysqli_fetch_assoc($produk)) { ?>
-            <option value="<?= (int) $brg['id_produk'] ?>">
-                <?= aman($brg['nama_produk']) ?> - <?= rupiah($brg['harga']) ?> (stok <?= (int) $brg['stok'] ?>)
-            </option>
-        <?php } ?>
-    </select>
+    <div>
+        <label>Produk</label>
+        <select name="id_produk" required>
+            <option value="">-- Pilih Produk --</option>
+            <?php while ($brg = mysqli_fetch_assoc($produk)) { ?>
+                <option value="<?= (int) $brg['id_produk'] ?>">
+                    <?= aman($brg['nama_produk']) ?> - <?= rupiah($brg['harga']) ?> (stok <?= (int) $brg['stok'] ?>)
+                </option>
+            <?php } ?>
+        </select>
+    </div>
 
-    <label>Jumlah</label>
-    <input type="number" name="jumlah" min="1" required>
+    <div class="penuh">
+        <label>Jumlah</label>
+        <input type="number" name="jumlah" min="1" required>
+    </div>
 
     <button class="tombol" name="simpan">Simpan Transaksi</button>
 </form>
